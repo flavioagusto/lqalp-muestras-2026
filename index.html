@@ -242,14 +242,6 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     <div class="lq-chart" data-draw="c-carga" data-source="carga_mensual"></div>
   </section>
 
-  <section class="lq-card" id="incremento-semanal" data-embeddable>
-    <h2 class="lq-h2">Incremento semanal por área</h2>
-    <p class="lq-sub">Muestras por semana (lunes a domingo) apiladas por área (o por cliente del área elegida) y promedio móvil de 4 semanas del total. Franja gris: 3 ago – 27 sep. Franja verde: desde el 28 sep. Se excluye la semana en curso.</p>
-    <p class="lq-inc-line">Promedio semanal: <b data-draw="i-a" data-source="incremento" data-field="prom_ago_sep" data-where="fila=total">—</b> muestras en ago–sep → <b data-draw="i-b" data-source="incremento" data-field="prom_reciente" data-where="fila=total">—</b> desde el 28 sep (<b data-draw="i-p" data-source="incremento" data-field="variacion" data-where="fila=total">—</b>).</p>
-    <ul class="lq-legend lq-areas-legend" data-draw="leg-serie" data-extra="ma"></ul>
-    <div class="lq-chart lq-tall" data-draw="c-semarea" data-source="semanal_area incremento"></div>
-  </section>
-
 
   <section class="lq-card" id="evolucion-clientes" data-embeddable>
     <h2 class="lq-h2">Evolución por cliente</h2>
