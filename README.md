@@ -1,6 +1,6 @@
 # Evolución del ingreso de muestras · LQALP 2026
 
-Dashboard sin conexión del registro de ingreso de muestras (Reg. LQALP-7.5.6-24), con datos hasta el 29/12/2026.
+Dashboard sin conexión del registro de ingreso de muestras (Reg. LQALP-7.5.6-24), con datos hasta el 30/12/2026.
 
 Ver en línea: https://flavioagusto.github.io/lqalp-muestras-2026/
 
